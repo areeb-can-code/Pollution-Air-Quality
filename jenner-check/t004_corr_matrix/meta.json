@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_corr_matrix",
+  "source_file": "PAQ SAS Reproducible Code.sas",
+  "source_blob_sha": "2864bb4d07dfab2aa3b48f7a274407486577aacc",
+  "source_commit": "cfd10caafd86e177da214fac8c213158c0740862",
+  "notes": "The 'Modify Data and Overwrite air_quality' DROP step followed by PROC CORR with plots=matrix(histogram), used by the group to look for collinear/descriptive variables to trim before modeling. The source's DROP list also names VAR1/Address/County/Units_NO2/Units_O3 (x2)/Units_SO2/Units_CO -- columns this self-contained bundle's inline dataset never introduces (no CSV index column, no per-observation address/units fields), so the DROP list here keeps only the analogous columns (State, City) plus the *_1st_Max_Value / *_AQI collinear pollutant fields, unchanged from the source. The source's PROC IMPORT is replaced with inline DATALINES (40 rows) since the shipped runner sends only SAS source text, no data files; DROP semantics and PROC CORR statement otherwise unchanged."
+}

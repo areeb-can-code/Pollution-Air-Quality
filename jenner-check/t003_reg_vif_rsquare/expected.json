@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T08:55:00Z",
+  "_captured_run_id": "r_71e9b97ed1cd4b85a20cc24804754475",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (40 lines)",
+    "NOTE: Wrote air_quality (40 rows, 24 columns).",
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: PROC REG ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "not full rank"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
