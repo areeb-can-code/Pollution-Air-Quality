@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T08:55:00Z",
+  "_captured_run_id": "r_c8a71e4f0254431989076f2bf9e5eacd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (20 lines)",
+    "NOTE: Wrote air_quality (20 rows, 22 columns).",
+    "NOTE: Wrote air_quality (20 rows, 24 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 24 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
